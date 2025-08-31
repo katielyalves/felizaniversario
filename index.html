@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Feliz Aniversário! 🎉</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stars"></div>
+  <canvas id="confetti"></canvas>
+  <div class="balloons" id="balloons"></div>
+
+  <div class="wrap">
+    <section class="card">
+      <div class="glow"></div>
+      <div class="content">
+        <header>
+          <div>
+            <div class="title">Feliz Aniversário, <span id="nomeSpan">você</span>! 🎂✨</div>
+            <div class="subtitle">Que seu novo ciclo seja leve, próspero e cheio de amor.</div>
+          </div>
+          <button class="btn" id="btnConfete">Soltar confete 🎉</button>
+        </header>
+
+        <div class="typewriter" id="frase"></div>
+
+        <div class="controls">
+          <input class="input" id="nome" placeholder="Digite o nome do(a) aniversariante" />
+          <button class="btn" id="btnNome">Personalizar</button>
+          <button class="btn secondary" id="btnSurpresa">Surpresa ✨</button>
+        </div>
+
+        <div class="grid">
+          <div class="tile">
+            <h4>Desejo 1</h4>
+            <p>Saúde vibrante para viver tudo o que a vida tem de melhor.</p>
+          </div>
+          <div class="tile">
+            <h4>Desejo 2</h4>
+            <p>Coragem para seguir os sonhos e celebrar cada conquista.</p>
+          </div>
+          <div class="tile">
+            <h4>Desejo 3</h4>
+            <p>Amor, bênçãos e pessoas incríveis por perto — hoje e sempre.</p>
+          </div>
+        </div>
+
+        <footer>
+          <span>Feito com HTML • CSS • JavaScript</span>
+          <span id="ano"></span>
+        </footer>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast">Mensagem personalizada atualizada ✅</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
